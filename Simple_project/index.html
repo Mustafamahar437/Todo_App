@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Web App — Todo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Simple Todo App</h1>
+      <form id="todo-form">
+        <input id="todo-input" placeholder="Add a new todo" autocomplete="off" />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+      <p class="hint">Todos are stored in <code>localStorage</code>.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
